@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Слайдер проектов</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="slider-container">
+        <div class="slider-nav-links">
+            <a href="#" class="nav-link" data-slide-index="0">Кот первый</a>
+            <a href="#" class="nav-link" data-slide-index="1">Кот второй</a>
+            <a href="#" class="nav-link" data-slide-index="2">Три веселых кота</a>
+        </div>
+
+        <div class="slider">
+            <div class="slider-image-wrapper">
+                <img src="" alt="Проект" class="slider-main-image">
+            </div>
+
+            <div class="slider-info">
+                <div class="info-header">
+                    <div class="project-type">Тип проекта</div>
+                    <div class="project-title">Кот первый</div>
+                </div>
+                <div class="project-description">
+                   Кот кота видит из далека.
+                </div>
+                <div class="project-details">
+                    <div class="detail-item">
+                        <div class="detail-label">Размер хвоста</div>
+                        <div class="detail-value" data-type="area">81 m2</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Время сна:</div>
+                        <div class="detail-value" data-type="repair-time">3.5 months</div>
+                    </div>
+                    <div class="detail-item">
+                        <div class="detail-label">Стоимость содержания:</div>
+                        <div class="detail-value" data-type="repair-cost">Upon request</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-controls">
+            <div class="prev-arrow">‹</div>
+            <div class="slider-dots">
+            </div>
+            <div class="next-arrow">›</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
